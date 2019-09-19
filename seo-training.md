@@ -1,0 +1,1 @@
+[seo training](https://tscer.org/seo-training-course-certification/)
